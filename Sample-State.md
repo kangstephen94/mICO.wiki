@@ -20,7 +20,7 @@
       }
    }
    current_user: {
-      profile_name: 'username'
+      profile_id: 'username'
       favorites: [
          1: {
             name: 'name'
@@ -32,7 +32,8 @@
            description: 
            image: 
          }
-   }
+      ]
+   } 
 }
 
 ```
